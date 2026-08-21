@@ -7,7 +7,7 @@
 - 🎓 Currently pursuing **M.Sc. in System Science and Engineering** at **uOttawa** (GPA 3.8).
 - 💼 **Experience:** Former **Samsung** & **Mavenir** Engineer (RAN Virtualization & Systems).
 - 📡 **Specialization:** 5G RAN ,5G NPN setup, Cloud Computing, Virtulization, Kubernetes , Network Security, Data Scinece, Machine Learning, Networking, and Linux
-- 🎯 **Goal:** Seeking an **Intership role in 5G, Cloud & Consultant** role for Summer 2026.
+- 🎯 **Goal:** Seeking an **Full-Time role at 5G, Cloud & Network Security** roles from January 2027.
 - 🛠️ **Approach:** I combine deep protocol knowledge (TCP/IP, VLAN, LDP) with modern automation (Python, Bash, Docker).
 
 ---
@@ -17,10 +17,10 @@
 | Domain | Skills & Tools |
 | :--- | :--- |
 | **Networking Protocols** | TCP/IP, BGP, OSPF, MPLS, LDP, RSVP, IS-IS, SR, VLAN, IGMP |
-| **Cloud & DevOps** | Docker, Kubernetes, OpenShift, Oracle Cloud (OCI), AWS, Git |
+| **Cloud & DevOps** | Docker, Kubernetes, OpenShift, Oracle Cloud (OCI), AWS, Azure ,Git |
 | **5G & Wireless Systems** | 5G NR (FR1/FR2), CU/DU Integration, 5GC Integration, Radio Validation, O-RAN Architecture, FOA Support, Regression Testing, RF/Microwave Fundamental, RAN Troubleshooting |
 | **Automation & Scripting** | Python, Bash/Shell, YAML, XML, JSON |
-| **Tools & Platforms** | Prometheus, Jira, Wireshark, Cisco IOS, Linux (CentOS/Ubuntu) |
+| **Tools & Platforms** | Prometheus, Jira, Wireshark, Cisco IOS, Linux (CentOS/Ubuntu), Bicep, Terraform  |
 | **Machine Learning & Data Science** | Data Preprocessing, Supervised & Unsupervised Learning, Model Evaluation, Loss Functions |
 
 
