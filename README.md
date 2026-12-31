@@ -33,14 +33,21 @@ I bring **6+ years of industry experience** troubleshooting enterprise firewalls
 
 ### 🔭 Featured Projects
 
+- **MindMesh — Air-Gapped Private AI Knowledge Workspace** *(uOttawa GNG 5902, Completed Dec 2026 | Code Private — Client-Owned)*
+  - **Role:** Project Manager (4-person team) — Agile/Jira governance, client & advisor alignment, RBAC/access-control requirements, risk register, testing validation, and AWS (`ca-central-1`) dev/test environment management.
+  - **Problem & Architecture:** Built for an Ottawa consultancy (**DFFRNT** — *replace with "an Ottawa strategy & design consultancy" if NDA/naming isn't confirmed*) managing ~1 TB of confidential client, HR, and financial files. Designed around a **3-tier project workspace** running fully offline via Docker Compose (FastAPI, PostgreSQL, Qdrant, Ollama, React) with zero outbound cloud traffic.
+  - **Key Security & Control-Plane Wins:**
+    - Enforced **deterministic pre-retrieval RBAC** (database permission tags injected into Qdrant before search) rather than relying on probabilistic LLM prompt rules.
+    - Implemented **two-way file lifecycle & deletion cascades** so removing a file purges both disk storage and vector chunks (fixing orphaned-vector data leaks found in the inherited prototype).
+    - Validated on a 200-question benchmark (**80.2% accuracy** vs. 50.8% Open WebUI / 50.5% AnythingLLM on the same local model), **95.6% complete citations**, **15.9s response time**, **93.8% abstention** on unanswerable queries, **268/268 security rule tests passed** (0 leaks), **42/42 revocation tests passed**, and an **85 SUS score**.
+
+
 - **[Cloud-Watchdog](https://github.com/jaimindevops/Cloud-Watchdog)** — *Hybrid-Cloud Network Monitoring & Alerting*
   - **Stack:** Python, OCI, GitHub Actions, Docker
   - **What it does:** Runs automated network path diagnostics (`tracepath`) and pushes Slack alerts when TCP/SSL services fail.
+
 - **AWS AI Gateway Control Plane** *(In Progress — add repo link once pushed)*
-  - **Focus:** Auth (Cognito JWT groups + `403` enforcement), DynamoDB token budgets (`429`), Lambda regex DLP scrubbing, CloudWatch structured JSON logs + summaries, Kubernetes `ResourceQuota` YAML (`64Gi` policy-as-code), and Azure APIM mapping docs.
-
-> **Methodology Note:** My core strength is systems architecture, network/security boundaries, protocol diagnosis, and Day-2 operations. Application-level Python scripts in my projects are often accelerated with AI coding assistants so I can focus on architecture, access controls, failure modes, and validation.
-
+  - **Focus:** Auth (Cognito JWT groups + `403` enforcement), DynamoDB token budgets (`429`), Lambda regex DLP scrubbing, CloudWatch structured JSON logs + daily summaries, and Kubernetes `ResourceQuota` YAML (`64Gi` policy-as-code)[cite: 3].
 ---
 
 ### 💼 Professional Background
