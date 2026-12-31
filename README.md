@@ -14,8 +14,7 @@ I bring **6+ years of industry experience** troubleshooting enterprise firewalls
 
 ### 📜 Certifications
 
-- **Active:** AWS Certified AI Practitioner (`AIF-C01`) · Oracle Cloud Infrastructure (OCI) Associate · Cisco CCNA *(verify expiry dates on Credly before publishing)*
-- **Renewing / Prior Credentials:** AWS Certified Solutions Architect – Associate (`SAA-C03` — renewing) · Prior Fortinet NSE 4 & NSE 7 (earned during Fortinet tenure)
+- **Active:** AWS Certified AI Practitioner (`AIF-C01`) · Oracle Cloud Infrastructure (OCI) Associate · Cisco CCNA · AWS Certified Solutions Architect – Associate  · Prior Fortinet NSE 4 & NSE 7
 
 ---
 
@@ -56,4 +55,4 @@ I bring **6+ years of industry experience** troubleshooting enterprise firewalls
 ### 📬 Connect
 
 - **Location:** Ottawa, ON, Canada (open to hybrid/remote roles across Canada)
-- **LinkedIn:** [linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/YOUR-HANDLE)
+- **LinkedIn:** https://www.linkedin.com/in/jaimin-sharma/
